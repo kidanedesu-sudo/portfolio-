@@ -1,7 +1,7 @@
 # Desale Kidane Asmamaw — Portfolio
 
 A modern, responsive research portfolio for a senior researcher in irrigation engineering,
-crop and hydrological modelling, water productivity, soil-plan water relation, climate-smart agriculture, precision agriculture, soil health, crop productivity, soil and water conservation, and climate change.
+crop and hydrological modelling, water productivity, soil-plan water relation, climate-smart agriculture, conservation agriculture, precision agriculture, soil health, crop productivity, soil and water conservation, and climate change.
 
 ## Run locally
 
